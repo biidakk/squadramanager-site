@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squadra Manager – challenge</title>
+<meta name="description" content="A challenge between friends in Squadra Manager: the same club and the same start for both of you.">
+<link rel="canonical" href="https://squadramanager.com/c/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Squadra Manager">
+<meta property="og:title" content="Squadra Manager – challenge">
+<meta property="og:description" content="A challenge between friends in Squadra Manager: the same club and the same start for both of you.">
+<meta property="og:image" content="https://squadramanager.com/og.png">
+<meta property="og:url" content="https://squadramanager.com/c/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06122b">
+<meta name="apple-itunes-app" content="app-id=6825581274">
+<link rel="icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/icon-512.png">
+<link rel="stylesheet" href="/site.css?v=11eea">
+<meta name="robots" content="noindex">
+<style>
+.ch-code { display: inline-block; margin: 6px auto 4px; padding: 16px 22px; border: 2px solid var(--gold); border-radius: 14px; background: rgba(4, 14, 40, .7);
+  font: 700 24px/1.35 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .04em; word-break: break-word; max-width: 100%; }
+.ch-label { display: block; margin-top: 26px; color: var(--muted); font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.ch-acts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 22px auto 6px; }
+.ch-acts button { font: inherit; cursor: pointer; }
+.ch-acts [hidden] { display: none; }
+.ch-how { color: var(--muted); max-width: 30em; margin: 26px auto 0; }
+@media (max-width: 520px) { .ch-code { font-size: 19px; padding: 14px 14px; } }
+</style>
+
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="/"><img src="/icon-512.png" alt="" width="36" height="36"><b>Squadra Manager <em>27</em></b></a>
+  <nav class="main-nav" aria-label="Main"><a href="/#features">The game</a><a href="/formations/">Formations</a><a href="/football-pyramids/">Pyramids</a><a href="/guides/">Guides</a><a href="/whats-new.html">What&#x27;s new</a></nav>
+  <details class="lang"><summary aria-label="Language">EN</summary><div><a href="/" lang="en" aria-current="page">English</a><a href="/cs/" lang="cs">Čeština</a><a href="/de/" lang="de">Deutsch</a><a href="/es/" lang="es">Español</a><a href="/pt/" lang="pt-BR">Português</a><a href="/tr/" lang="tr">Türkçe</a><a href="/ru/" lang="ru">Русский</a><a href="/id/" lang="id">Bahasa Indonesia</a><a href="/fr/" lang="fr">Français</a></div></details>
+  <a class="dl-btn" href="/download/">Download</a>
+  <a class="discord" href="https://discord.gg/96TJ463GpJ" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.5 5.3A17 17 0 0 0 15.3 4l-.5 1.1a15.6 15.6 0 0 0-5.6 0L8.7 4a17 17 0 0 0-4.2 1.3C1.8 9.3 1.1 13.2 1.4 17a17 17 0 0 0 5.2 2.6l1.1-1.8c-.6-.2-1.2-.5-1.8-.9l.4-.3a12 12 0 0 0 11.4 0l.4.3c-.6.4-1.2.7-1.8.9l1.1 1.8a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-3.1-11.7ZM8.7 14.8c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Zm6.6 0c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Z"/></svg></a>
+  <a class="discord" href="https://www.facebook.com/squadramanager" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></a>
+  <a class="discord" href="https://www.instagram.com/squadramanager/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2ZM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0Zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9Z"/></svg></a>
+  <details class="menu"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav aria-label="Menu"><a href="/#features">The game</a><a href="/formations/">Formations</a><a href="/football-pyramids/">Pyramids</a><a href="/guides/">Guides</a><a href="/whats-new.html">What&#x27;s new</a><a href="/download/">Download</a></nav></details>
+</div></header>
+<main class="article download"><div class="wrap narrow">
+<img src="/icon-512.png" alt="" width="96" height="96" class="dl-icon">
+<h1 id="ch-h">Squadra Manager</h1>
+<p class="lead" id="ch-lead" style="margin-left:auto;margin-right:auto"></p>
+<div id="ch-box" hidden>
+<span class="ch-label" id="ch-label"></span>
+<div class="ch-code" id="ch-code"></div>
+<div class="ch-acts"><a class="btn" id="ch-open" hidden></a><button class="btn ghost" id="ch-copy" type="button"></button></div>
+<p class="ch-how" id="ch-how"></p>
+</div>
+<div class="badges"><a class="store" href="https://play.google.com/store/apps/details?id=com.squadramanager.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3ddc84" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Zm10.9 10.9 2.6 2.6-11.6 6.6 9-9.2Zm3.9-4.1 3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-2.8-2.8 2.8-2.7ZM5.5 1.7l11.6 6.6-2.6 2.6-9-9.2Z"/></svg><span><b>Google Play</b></span></a><a class="store" href="https://apps.apple.com/app/id6825581274"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9ZM14 5.3c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg><span><b>App Store</b></span></a></div>
+<p><a href="/" id="ch-home">Go to the home page</a></p>
+</div></main>
+<script>
+(function () {
+  var L = {"en": {"h": "You have been challenged", "lead": "Same club, same start in Squadra Manager.", "open": "Open in the game", "copy": "Copy the code", "copied": "Copied", "how": "No game yet? Install it, then open Scenarios › Challenges and paste the code.", "nf": "Page not found", "home": "Go to the home page", "bad": "This link has no challenge code.", "label": "Challenge code", "q": "Can you do better?"}, "cs": {"h": "Dostal jsi výzvu", "lead": "Stejný klub, stejný start ve hře Squadra Manager.", "open": "Otevřít ve hře", "copy": "Zkopírovat kód", "copied": "Zkopírováno", "how": "Ještě hru nemáš? Nainstaluj ji, otevři Scénáře › Výzvy a vlož kód.", "nf": "Stránka nenalezena", "home": "Na úvodní stránku", "bad": "V tomto odkazu není kód výzvy.", "label": "Kód výzvy", "q": "Zvládneš to líp?"}, "es": {"h": "Te han desafiado", "lead": "Mismo club, mismo comienzo en Squadra Manager.", "open": "Abrir en el juego", "copy": "Copiar el código", "copied": "Copiado", "how": "¿Aún no tienes el juego? Instálalo, abre Escenarios › Desafíos y pega el código.", "nf": "Página no encontrada", "home": "Ir a la página de inicio", "bad": "Este enlace no tiene ningún código de desafío.", "label": "Código del desafío", "q": "¿Puedes hacerlo mejor?"}, "pt": {"h": "Você foi desafiado", "lead": "Mesmo clube, mesmo começo no Squadra Manager.", "open": "Abrir no jogo", "copy": "Copiar o código", "copied": "Copiado", "how": "Ainda não tem o jogo? Instale, abra Cenários › Desafios e cole o código.", "nf": "Página não encontrada", "home": "Ir para a página inicial", "bad": "Este link não tem código de desafio.", "label": "Código do desafio", "q": "Consegue fazer melhor?"}, "de": {"h": "Du wurdest herausgefordert", "lead": "Gleicher Verein, gleicher Start in Squadra Manager.", "open": "Im Spiel öffnen", "copy": "Code kopieren", "copied": "Kopiert", "how": "Noch kein Spiel? Installiere es, öffne Szenarien › Challenges und füge den Code ein.", "nf": "Seite nicht gefunden", "home": "Zur Startseite", "bad": "Dieser Link enthält keinen Challenge-Code.", "label": "Challenge-Code", "q": "Schaffst du es besser?"}, "tr": {"h": "Sana meydan okundu", "lead": "Squadra Manager'da aynı kulüp, aynı başlangıç.", "open": "Oyunda aç", "copy": "Kodu kopyala", "copied": "Kopyalandı", "how": "Oyun sende yok mu? Yükle, Senaryolar › Meydan okumalar bölümünü aç ve kodu yapıştır.", "nf": "Sayfa bulunamadı", "home": "Ana sayfaya git", "bad": "Bu bağlantıda meydan okuma kodu yok.", "label": "Meydan okuma kodu", "q": "Daha iyisini yapabilir misin?"}, "ru": {"h": "Тебе бросили вызов", "lead": "Тот же клуб, тот же старт в Squadra Manager.", "open": "Открыть в игре", "copy": "Скопировать код", "copied": "Скопировано", "how": "Ещё нет игры? Установи её, открой Сценарии › Вызовы и вставь код.", "nf": "Страница не найдена", "home": "На главную", "bad": "В этой ссылке нет кода вызова.", "label": "Код вызова", "q": "Сможешь лучше?"}, "id": {"h": "Kamu ditantang", "lead": "Klub sama, awal yang sama di Squadra Manager.", "open": "Buka di game", "copy": "Salin kode", "copied": "Disalin", "how": "Belum punya gamenya? Pasang, buka Skenario › Tantangan, lalu tempel kodenya.", "nf": "Halaman tidak ditemukan", "home": "Ke halaman utama", "bad": "Tautan ini tidak berisi kode tantangan.", "label": "Kode tantangan", "q": "Bisa lebih baik?"}, "fr": {"h": "Tu as été défié", "lead": "Même club, même départ dans Squadra Manager.", "open": "Ouvrir dans le jeu", "copy": "Copier le code", "copied": "Copié", "how": "Pas encore le jeu ? Installe-le, ouvre Scénarios › Défis et colle le code.", "nf": "Page introuvable", "home": "Aller à l'accueil", "bad": "Ce lien ne contient pas de code de défi.", "label": "Code du défi", "q": "Peux-tu faire mieux ?"}, "it": {"h": "Sei stato sfidato", "lead": "Stesso club, stessa partenza in Squadra Manager.", "open": "Apri nel gioco", "copy": "Copia il codice", "copied": "Copiato", "how": "Non hai ancora il gioco? Installalo, apri Scenari › Sfide e incolla il codice.", "nf": "Pagina non trovata", "home": "Vai alla home", "bad": "Questo link non contiene un codice sfida.", "label": "Codice della sfida", "q": "Sai fare meglio?"}, "pl": {"h": "Rzucono ci wyzwanie", "lead": "Ten sam klub, ten sam start w Squadra Manager.", "open": "Otwórz w grze", "copy": "Skopiuj kod", "copied": "Skopiowano", "how": "Nie masz jeszcze gry? Zainstaluj ją, otwórz Scenariusze › Wyzwania i wklej kod.", "nf": "Nie znaleziono strony", "home": "Przejdź do strony głównej", "bad": "W tym linku nie ma kodu wyzwania.", "label": "Kod wyzwania", "q": "Dasz radę lepiej?"}, "uk": {"h": "Тобі кинули виклик", "lead": "Той самий клуб, той самий старт у Squadra Manager.", "open": "Відкрити у грі", "copy": "Скопіювати код", "copied": "Скопійовано", "how": "Ще не маєш гри? Встанови її, відкрий Сценарії › Виклики і встав код.", "nf": "Сторінку не знайдено", "home": "На головну", "bad": "У цьому посиланні немає коду виклику.", "label": "Код виклику", "q": "Зможеш краще?"}};
+  var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  var t = L[lang] || L.en;
+  var where = location.pathname + location.search + location.hash;
+  var m = /[\/?&#]c[\/=]#?(SM[CRcr][-0-9A-Za-z]{16,170})/i.exec(where);
+  var raw = m ? m[1].replace(/-/g, '').toUpperCase() : '';
+  var ok = /^SM[CR][0-9A-Z]{16,140}$/.test(raw);
+  var inC = /^\/c(\/|$)/.test(location.pathname);
+  var $ = function (id) { return document.getElementById(id); };
+  document.documentElement.lang = L[lang] ? lang : 'en';
+  $('ch-how').textContent = t.how;
+  $('ch-home').textContent = t.home;
+  if (!ok) {
+    $('ch-h').textContent = inC ? t.h : t.nf;
+    $('ch-lead').textContent = inC ? t.bad : '';
+    document.title = (inC ? t.h : t.nf) + ' – Squadra Manager';
+    return;
+  }
+  var n = raw.slice(2, 3) === 'R' ? 5 : 4;
+  var code = raw.slice(0, 3) + '-' + raw.slice(3).replace(new RegExp('(.{' + n + '})(?=.)', 'g'), '$1-');
+  $('ch-h').textContent = t.h;
+  $('ch-lead').textContent = t.lead + ' ' + t.q;
+  $('ch-label').textContent = t.label;
+  $('ch-code').textContent = code;
+  $('ch-box').hidden = false;
+  document.title = t.h + ' – Squadra Manager';
+  var ua = navigator.userAgent || '';
+  var phone = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var open = $('ch-open');
+  open.textContent = t.open;
+  open.href = 'squadramanager://c/' + raw;
+  open.hidden = !phone;
+  var copy = $('ch-copy');
+  copy.textContent = t.copy;
+  copy.addEventListener('click', function () {
+    var done = function () { copy.textContent = t.copied; setTimeout(function () { copy.textContent = t.copy; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, function () {});
+    else {
+      var r = document.createRange(); r.selectNodeContents($('ch-code'));
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      try { if (document.execCommand('copy')) done(); } catch (e) {}
+    }
+  });
+})();
+</script><footer><div class="wrap foot">
+  <div class="foot-cols">
+    <div><div class="brand"><img src="/icon-512.png" alt="" width="28" height="28"><b>Squadra Manager 27</b></div>
+      <p>A football manager for Android and iPhone. Seasons in minutes, no ads, plays offline.</p></div>
+    <nav aria-label="Game"><b>Game</b><a href="/">Home</a><a href="/download/">Download</a><a href="/offline-football-manager-game/">Offline football manager</a><a href="/whats-new.html">What&#x27;s new</a><a href="/press.html">Press</a></nav>
+    <nav aria-label="Guides"><b>Guides</b><a href="/guides/beginners-guide/">Beginner's guide</a><a href="/guides/lower-league-promotion/">Lower-league promotion</a><a href="/formations/">Football formations</a><a href="/football-pyramids/">Football pyramids</a></nav>
+    <nav aria-label="Help"><b>Help</b><a href="https://discord.gg/96TJ463GpJ">Discord</a><a href="https://www.facebook.com/squadramanager">Facebook</a><a href="https://www.instagram.com/squadramanager/">Instagram</a><a href="mailto:support@squadramanager.com">support@squadramanager.com</a><a href="/privacy.html">Privacy policy</a></nav>
+  </div>
+  <div class="langs"><a href="/" lang="en" aria-current="page">English</a><a href="/cs/" lang="cs">Čeština</a><a href="/de/" lang="de">Deutsch</a><a href="/es/" lang="es">Español</a><a href="/pt/" lang="pt-BR">Português</a><a href="/tr/" lang="tr">Türkçe</a><a href="/ru/" lang="ru">Русский</a><a href="/id/" lang="id">Bahasa Indonesia</a><a href="/fr/" lang="fr">Français</a></div>
+  <small>© 2026 Calmshops LTD</small>
+</div></footer><script>
+document.querySelectorAll('.menu nav a').forEach(function (a) { a.addEventListener('click', function () { a.closest('details').open = false; }); });
+document.querySelectorAll('.lang a').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('sm-lang', a.getAttribute('lang')); } catch (e) {} }); });
+</script>
+</body>
+</html>
