@@ -247,3 +247,6 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 56px; color: var(--m
 .new-box h2 { font-size: clamp(26px, 3vw, 38px); }
 .new-box p { color: var(--muted); font-size: 18px; margin: 0; }
 @media (max-width: 900px) { .new-ver { padding-top: 48px; } .new-box { grid-template-columns: 1fr; gap: 24px; padding: 22px; } }
+.new-up { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; width: 100%; max-width: 900px; margin: 0 auto; }
+.new-up img { width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(255, 255, 255, .16); }
+@media (max-width: 900px) { .new-up { display: flex; min-width: 0; overflow-x: auto; gap: 14px; padding-bottom: 6px; scroll-snap-type: x mandatory; } .new-up img { flex: 0 0 68%; width: 68%; scroll-snap-align: center; } .new-box > * { min-width: 0; } }
